@@ -1,4 +1,4 @@
-var cacheName = '望月编辑今天也在被迫加班';
+var cacheName = '望月编辑今天也在努力工作';
 
 /* Start the service worker and cache all of the app's content or use the existing one */
 self.addEventListener('install', function (e) {
